@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+
+# Pinning versions for better stability
+passlib==1.7.4
+bcrypt==3.2.0
+python-jose[cryptography]
+python-multipart
+scikit-learn
+pandas
+joblib
+
+# Gemini API libraries
+google-generativeai
+python-dotenv
